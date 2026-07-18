@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Manager - AI Knowledge Base</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="header-content">
+                <h1>Restaurant Menu Manager</h1>
+                <p>AI Knowledge Base Panel</p>
+            </div>
+            <div class="api-key-container">
+                <span class="api-label">Chatbot API Key:</span>
+                <code id="api-key-display">chatbot_secret_key_123</code>
+            </div>
+        </header>
+
+        <main>
+            <div class="actions-bar">
+                <button id="add-category-btn" class="primary-btn">+ Añadir Categoría</button>
+                <button id="save-menu-btn" class="success-btn">Guardar Menú</button>
+            </div>
+
+            <div id="menu-container" class="menu-container">
+                <!-- Las categorías se renderizarán aquí -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Template for Category -->
+    <template id="category-template">
+        <div class="category-card" data-id="">
+            <div class="category-header">
+                <input type="text" class="category-name-input" placeholder="Nombre de Categoría (ej. Entradas)">
+                <div class="category-actions">
+                    <button class="add-item-btn secondary-btn" title="Añadir Producto">+ Producto</button>
+                    <button class="delete-category-btn danger-btn" title="Eliminar Categoría">Eliminar</button>
+                </div>
+            </div>
+            <div class="items-list">
+                <!-- Los ítems irán aquí -->
+            </div>
+        </div>
+    </template>
+
+    <!-- Template for Item -->
+    <template id="item-template">
+        <div class="item-row" data-id="">
+            <div class="item-inputs">
+                <div class="input-group">
+                    <input type="text" class="item-name" placeholder="Nombre del producto">
+                </div>
+                <div class="input-group">
+                    <input type="number" class="item-price" placeholder="Precio ($)" step="0.01">
+                </div>
+                <div class="input-group full-width">
+                    <input type="text" class="item-desc" placeholder="Descripción breve">
+                </div>
+            </div>
+            <div class="item-actions">
+                <label class="toggle-switch">
+                    <input type="checkbox" class="item-available" checked>
+                    <span class="slider"></span>
+                </label>
+                <span class="status-label">Disponible</span>
+                <button class="delete-item-btn danger-text-btn">✕</button>
+            </div>
+        </div>
+    </template>
+
+    <div id="toast" class="toast hidden">Guardado exitosamente</div>
+
+    <script src="app.js"></script>
+</body>
+</html>

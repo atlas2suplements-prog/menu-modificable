@@ -1,0 +1,42 @@
+[
+    {
+        "id": "hvchk1123",
+        "name": "pizza",
+        "items": [
+            {
+                "id": "yb80hr4p6",
+                "name": "pizza margarita",
+                "description": "pepeorokr",
+                "price": 35.0,
+                "available": true
+            },
+            {
+                "id": "eaoapp503",
+                "name": "parrilla",
+                "description": "lomito",
+                "price": 10.0,
+                "available": true
+            }
+        ]
+    },
+    {
+        "id": "uy61ickyo",
+        "name": "bebidas",
+        "items": [
+            {
+                "id": "xiiixrpsz",
+                "name": "cocacola",
+                "description": "",
+                "price": 1.5,
+                "available": true
+            },
+            {
+                "id": "3t22k85n1",
+                "name": "agua",
+                "description": "",
+                "price": 1.4,
+                "available": true
+            }
+        ]
+    }
+]
